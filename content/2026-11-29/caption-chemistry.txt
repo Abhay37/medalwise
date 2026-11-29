@@ -1,0 +1,12 @@
+Four small molecules, four bond angles. Can lone pairs alone decide the order? 📐
+
+Arrange the bond angles of NH₃, H₂O, NF₃ and PH₃ in decreasing order. NSEC-level chemical bonding.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 1.92.
+Same Ea, but 1/T changes less at higher T. ln(k₃/k₂) = ln 2 × (300 × 310)/(310 × 320) = 0.693 × 0.9375 = 0.650, so k₃/k₂ = e^0.650 ≈ 1.92. The 'doubles every 10 K' rule is only a rough guide.
+
+🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#ChemistryOlympiad #NSEC #USNCO #ChemicalBonding #VSEPR #BondAngle #MolecularShape #ChemistryPuzzle #JEEChemistry #Medalwise
