@@ -615,6 +615,50 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-11-30-maths",
+      "time": "2026-12-06T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-30/reel-maths.mp4",
+      "caption": "Add infinitely many fractions... and get something clean? ♾️\n\n1/3 + 2/21 + 3/91 + ... = Σ k/(k⁴ + k² + 1). Find its exact value. One factorisation unlocks it. IOQM / RMO-level series.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 2√5.\nLet AG = 2p, GD = p, BG = 2q, GE = q, with a right angle at G. Then 4q² + p² = 9 and 4p² + q² = 16, so p² + q² = 5. AB² = 4p² + 4q² = 20, so AB = 2√5. The right angle is between the MEDIANS, so it's not 10!\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#MathOlympiad #IOQM #RMO #AMC12 #Series #Telescoping #Algebra #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-30-physics",
+      "time": "2026-12-06T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-30/reel-physics.mp4",
+      "caption": "Swing a ball in a vertical circle on a rod instead of a string. Same minimum speed? 🔄\n\nLight rigid rod, L = 0.8 m. Minimum speed at the bottom to complete the circle, and the rod's force at the top? NSEP-level circular motion.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: D, 362.5 K.\nInsulated and rigid, so total internal energy is conserved. He: 2 × 3R/2 × 300 = 900R. N₂: 2 × 5R/2 × 400 = 2000R. (3R + 5R)T = 2900R, so T = 362.5 K. The diatomic gas stores more energy per kelvin, so it's not 350 K.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #CircularMotion #VerticalCircle #Mechanics #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-30-chemistry",
+      "time": "2026-12-06T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-30/reel-chemistry.mp4",
+      "caption": "Methoxy is an electron donor... so it always makes phenol less acidic. Right? 🧪\n\nRank by acidity: phenol, m-methoxyphenol, p-methoxyphenol, m-nitrophenol. NSEC-level organic chemistry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, NH₃ > H₂O > NF₃ > PH₃.\nNH₃ ≈ 107°, H₂O ≈ 104.5° (two lone pairs). In NF₃, F pulls the bond pairs away from N, so they repel less: ≈ 102°. PH₃: large P uses nearly pure p orbitals, ≈ 93.5°.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#ChemistryOlympiad #NSEC #USNCO #OrganicChemistry #Acidity #Phenols #ResonanceEffect #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-30-biology",
+      "time": "2026-12-07T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-30/reel-biology.mp4",
+      "caption": "A black Lab and a brown Lab have puppies. Some come out YELLOW. 🐶\n\nBlack BbEe × brown bbEe (ee = yellow, whatever B/b says). What fraction of the puppies will be brown? NSEB-level genetics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, (i) and (iv).\nCritical day 14 h = critical night 10 h of UNBROKEN dark. (i) 12 h dark: flowers. (ii) the flash splits 14 h into 7 + 7: no. (iii) 8 h dark: no. (iv) the flash leaves 13 h of dark: flowers!\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#BiologyOlympiad #NSEB #USABO #Genetics #Epistasis #Mendel #DogGenetics #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
