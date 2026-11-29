@@ -527,6 +527,94 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-11-28-chemistry",
+      "time": "2026-12-04T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-28/reel-chemistry.mp4",
+      "caption": "Rate doubles from 300 K to 310 K. Does it double again from 310 K to 320 K? 🌡️\n\nSame activation energy. By what factor does k rise from 310 K to 320 K? (ln 2 = 0.693) NSEC-level kinetics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, 2,3-dimethylbut-2-ene.\nH⁺ adds to C1, giving a 2° carbocation. A 1,2-methyl shift makes it 3°, so Br⁻ gives 2-bromo-2,3-dimethylbutane. Alc. KOH then eliminates (Zaitsev) to the tetrasubstituted alkene (CH₃)₂C=C(CH₃)₂.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#ChemistryOlympiad #NSEC #USNCO #ChemicalKinetics #ArrheniusEquation #ActivationEnergy #PhysicalChemistry #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-28-biology",
+      "time": "2026-12-04T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-28/reel-biology.mp4",
+      "caption": "Her dad was colour-blind. Her husband is colour-blind. She sees perfectly. 👀\n\nWhat's the chance their next baby is a colour-blind girl? NSEB-level genetics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: A, 20 mL/min, net reabsorbed.\nClearance = UV/P = 20 × 2/2 = 20 mL/min, far below GFR (125). Filtered 250 mg/min, excreted only 40, so 84% is reabsorbed. Urine is 10x richer only because most WATER is taken back.\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#BiologyOlympiad #NSEB #USABO #Genetics #SexLinkedInheritance #ColourBlindness #Pedigree #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-28-maths",
+      "time": "2026-12-04T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-28/reel-maths.mp4",
+      "caption": "Odd function means f(x) ≠ f(−x)... always? 🤔\n\nf(x) + 2f(1/x) = 3x for every real x ≠ 0. Find the sum of squares of all real x with f(x) = f(−x). IOQM / RMO-level functional equations.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 07.\n7⁴ = 2401 ≡ 01 (mod 100), so powers of 7 repeat every 4. The exponent 7^2026 ≡ (−1)^2026 = 1 (mod 4), so 7^(7^2026) ≡ 7¹ = 07.\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#MathOlympiad #IOQM #RMO #AMC12 #FunctionalEquations #Algebra #Functions #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-28-physics",
+      "time": "2026-12-05T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-28/reel-physics.mp4",
+      "caption": "Drop your magnifying lens in water. Does it still focus the same way? 🔍💧\n\nConvex glass lens (n = 1.5, f = 20 cm in air) fully in water (n = 4/3). Object in water 100 cm away. Where's the image? NSEP-level optics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: A, 2.45 m.\nOn a frictionless incline there's no torque about the centre, so the spin can't change and its energy can't become height. Only ½Mv² converts: h = v²/2g = 49/20 = 2.45 m. The ball is still spinning at the top!\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Optics #Lenses #Refraction #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-29-biology",
+      "time": "2026-12-05T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-29/reel-biology.mp4",
+      "caption": "Four light schedules, one short-day plant, two sneaky flashes of light. 🌸\n\nCritical day length 14 h. (i) 12L/12D, (ii) 10L/14D with a flash mid-night, (iii) 16L/8D, (iv) 8L/16D with a flash 3 h into the dark. Which bloom? NSEB-level plant physiology.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, 1/4.\nHer colour-blind dad gave her his Xa, so she is a sure carrier (XA Xa). Husband: Xa Y. P(girl) = 1/2 and P(she gets mum's Xa) = 1/2, so 1/4. Daughters CAN be colour-blind!\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#BiologyOlympiad #NSEB #USABO #PlantPhysiology #Photoperiodism #Flowering #Botany #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-29-maths",
+      "time": "2026-12-05T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-29/reel-maths.mp4",
+      "caption": "6 and 8 → 10? That's what the question WANTS you to think. 📐\n\nTriangle ABC: BC = 6, CA = 8, and the medians from A and B are perpendicular. Find AB. IOQM / RMO-level geometry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, 4.\nSwap x → 1/x and solve: f(x) = 2/x − x, an odd function. So f(x) = f(−x) forces f(x) = 0: x² = 2. Sum of squares = 2 + 2 = 4. Odd functions CAN equal their mirror, where they are zero!\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#MathOlympiad #IOQM #RMO #AMC12 #Geometry #Triangles #Medians #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-29-physics",
+      "time": "2026-12-05T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-29/reel-physics.mp4",
+      "caption": "Helium at 300 K meets nitrogen at 400 K, same number of moles. Is the final temperature 350 K? 🌡️🎈\n\nInsulated rigid box, 2 mol He | 2 mol N₂, partition removed. Final temperature? NSEP-level thermodynamics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, 400 cm, real.\nIn water the lens is much weaker: (1.5/(4/3) − 1) = 0.125 vs 0.5 in air, so f = 80 cm. Then 1/v = 1/80 − 1/100 = 1/400: a real image 400 cm away. Using f = 20 cm gives the trap answer 25 cm.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Thermodynamics #KineticTheory #IdealGas #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-29-chemistry",
+      "time": "2026-12-06T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-29/reel-chemistry.mp4",
+      "caption": "Four small molecules, four bond angles. Can lone pairs alone decide the order? 📐\n\nArrange the bond angles of NH₃, H₂O, NF₃ and PH₃ in decreasing order. NSEC-level chemical bonding.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 1.92.\nSame Ea, but 1/T changes less at higher T. ln(k₃/k₂) = ln 2 × (300 × 310)/(310 × 320) = 0.693 × 0.9375 = 0.650, so k₃/k₂ = e^0.650 ≈ 1.92. The 'doubles every 10 K' rule is only a rough guide.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#ChemistryOlympiad #NSEC #USNCO #ChemicalBonding #VSEPR #BondAngle #MolecularShape #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
