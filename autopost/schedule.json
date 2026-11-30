@@ -659,6 +659,50 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-12-01-physics",
+      "time": "2026-12-07T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-01/reel-physics.mp4",
+      "caption": "A pendulum swinging inside an accelerating car: does its rhythm change? 🚗⏱️\n\nPeriod 2.00 s at rest. The car accelerates at 7.5 m/s² on a level road. New period? (g = 10) NSEP-level SHM.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 5.66 m/s, and the rod pushes UP with mg.\nA rod can push, so the ball only needs to reach the top: ½mu² = mg(2L), so u = √(4gL) = √32 ≈ 5.66 m/s. At the top v = 0, so the rod must hold up the weight. The string answer (6.32 m/s) doesn't apply!\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #SHM #Pendulum #PseudoForce #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-01-chemistry",
+      "time": "2026-12-07T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-01/reel-chemistry.mp4",
+      "caption": "Burn it, cool it, absorb it. Can you name the gas? 💥\n\n20 mL of a hydrocarbon + 120 mL O₂ exploded. After cooling 90 mL, after KOH 30 mL. Which hydrocarbon? NSEC-level eudiometry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, m-nitro > m-methoxy > phenol > p-methoxy.\nm-NO₂ pulls electrons strongly (most acidic). From the meta position, –OCH₃ can't donate by resonance, so only its –I acts: MORE acidic than phenol. From para, its +M effect destabilises the phenoxide: least acidic.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#ChemistryOlympiad #NSEC #USNCO #Eudiometry #MoleConcept #GaseousState #Stoichiometry #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-01-biology",
+      "time": "2026-12-07T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-01/reel-biology.mp4",
+      "caption": "Heavy DNA goes light for 3 generations, then heavy again for 1. 🧬\n\n¹⁵N E. coli grows 3 generations in ¹⁴N, then 1 generation back in ¹⁵N. What fraction of the DNA molecules is hybrid? NSEB-level molecular biology.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 3/8.\nEe × Ee: 3/4 can show colour (E_), 1/4 are yellow (ee). Bb × bb: 1/2 are bb. Brown = bb AND E_ = 1/2 × 3/4 = 3/8. The full litter: black 3 : brown 3 : yellow 2.\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#BiologyOlympiad #NSEB #USABO #DNAReplication #MeselsonStahl #MolecularBiology #Genetics #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-01-maths",
+      "time": "2026-12-08T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-01/reel-maths.mp4",
+      "caption": "You can't even write this number on one page. Yet you can find this exactly. 🔢\n\nS(n) = digit sum of n. Find S(S(S(2025^2026))). Integer answer. IOQM / RMO-level number theory.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 1/2.\nk⁴ + k² + 1 = (k² − k + 1)(k² + k + 1), so each term = ½[1/(k² − k + 1) − 1/(k² + k + 1)]. The sum telescopes: ½(1 − 1/3 + 1/3 − 1/7 + ...) = 1/2.\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#MathOlympiad #IOQM #RMO #AMC12 #NumberTheory #DigitSum #Modular #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
