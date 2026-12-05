@@ -1,0 +1,12 @@
+Drop your magnifying lens in water. Does it still focus the same way? 🔍💧
+
+Convex glass lens (n = 1.5, f = 20 cm in air) fully in water (n = 4/3). Object in water 100 cm away. Where's the image? NSEP-level optics.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: A, 2.45 m.
+On a frictionless incline there's no torque about the centre, so the spin can't change and its energy can't become height. Only ½Mv² converts: h = v²/2g = 49/20 = 2.45 m. The ball is still spinning at the top!
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Optics #Lenses #Refraction #PhysicsPuzzle #JEEAdvanced #Medalwise
