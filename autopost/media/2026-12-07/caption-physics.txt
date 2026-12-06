@@ -1,0 +1,12 @@
+Max power when R = r? Careful! 🔋
+
+Cell: EMF 12 V, internal resistance 2 Ω, in series with a fixed 1 Ω resistor and a variable R. Which R gives maximum power IN R, and how much? NSEP-level current electricity.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: C, −Q/2.
+The earthed sphere sits at zero potential: kq/R + kQ/(2R) = 0, so q = −Q/2. Earthing means V = 0, not q = 0.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #CurrentElectricity #MaxPowerTransfer #Circuits #PhysicsPuzzle #JEEAdvanced #Medalwise
