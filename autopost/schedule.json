@@ -790,6 +790,50 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-12-02-chemistry",
+      "time": "2026-12-10T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-02/reel-chemistry.mp4",
+      "caption": "Three combustions, one hidden formation enthalpy. Can you find it? 🔥\n\nΔcH: C(graphite) −393.5, H₂ −285.8, C₂H₅OH(l) −1366.8 kJ/mol. ΔfH of liquid ethanol? NSEC-level thermochemistry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, C₃H₆.\nKOH absorbs CO₂: 90 − 30 = 60 mL = 20x, so x = 3. Leftover O₂ = 30 mL, so 90 mL was used: 20(x + y/4) = 90, giving y = 6. The hydrocarbon is C₃H₆ (propene).\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#ChemistryOlympiad #NSEC #USNCO #Thermochemistry #HessLaw #Enthalpy #PhysicalChemistry #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-02-biology",
+      "time": "2026-12-10T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-02/reel-biology.mp4",
+      "caption": "A competitive inhibitor triples Km. Vmax doesn't change. 🧪\n\nKm = 2 mM, Vmax = 100 µmol/min. With the inhibitor, what is the rate at [S] = 2 mM? NSEB-level biochemistry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 7/8.\n3 rounds in ¹⁴N: 8 molecules = 2 hybrid + 6 light. Back in ¹⁵N, each light one gives 2 hybrids (12), each hybrid gives 1 heavy + 1 hybrid (2 + 2). Hybrid = 14 of 16 = 7/8.\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#BiologyOlympiad #NSEB #USABO #Enzymes #EnzymeKinetics #MichaelisMenten #Biochemistry #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-02-maths",
+      "time": "2026-12-10T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-02/reel-maths.mp4",
+      "caption": "You've seen \"1/8\" before... but is it really 1/8 this time? 📐\n\nFind the exact value of cos(π/7) · cos(2π/7) · cos(4π/7). No calculator! IOQM / RMO-level trigonometry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: 9.\n2025 = 9 × 225, so 2025^2026 is a multiple of 9, and so is every digit sum. It has at most 6699 digits, so S ≤ 60291, S(S) ≤ 41, S(S(S)) ≤ 12. The only positive multiple of 9 up to 12 is 9.\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#MathOlympiad #IOQM #RMO #AMC12 #Trigonometry #TrigIdentities #Algebra #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-02-physics",
+      "time": "2026-12-11T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-02/reel-physics.mp4",
+      "caption": "Earth a sphere sitting inside a charged shell. Does it stay neutral? ⚡🌍\n\nSphere radius R inside a concentric shell (2R) carrying +Q. The sphere is earthed. Charge on the sphere? NSEP-level electrostatics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 1.79 s.\nIn the car's frame, g and the backward pseudo-acceleration (7.5) add as vectors: g_eff = √(10² + 7.5²) = 12.5 m/s². T' = 2.00 × √(10/12.5) ≈ 1.79 s. The pendulum hangs tilted and swings faster.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Electrostatics #Capacitance #Potential #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }

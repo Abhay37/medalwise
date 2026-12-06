@@ -1,0 +1,12 @@
+You've seen "1/8" before... but is it really 1/8 this time? 📐
+
+Find the exact value of cos(π/7) · cos(2π/7) · cos(4π/7). No calculator! IOQM / RMO-level trigonometry.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: 9.
+2025 = 9 × 225, so 2025^2026 is a multiple of 9, and so is every digit sum. It has at most 6699 digits, so S ≤ 60291, S(S) ≤ 41, S(S(S)) ≤ 12. The only positive multiple of 9 up to 12 is 9.
+
+🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#MathOlympiad #IOQM #RMO #AMC12 #Trigonometry #TrigIdentities #Algebra #MathPuzzle #GiftedKids #Medalwise
