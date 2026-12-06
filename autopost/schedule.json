@@ -703,6 +703,93 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-11-25-physics-r",
+      "time": "2026-12-08T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-25/reel-physics.mp4",
+      "caption": "A car honks while driving towards a wall. The driver hears the horn AND its echo: how many beats per second? 🚗🔊🧱\n\n20 m/s, 500 Hz horn, sound at 340 m/s. NSEP-level Doppler with a twist.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 26.7 m.\nTilt the axes along the slope. Perpendicular: u = 10 m/s, g = 5√3, so T = 4/√3 s. Along the slope: u = 10√3, g = −5, so d = 40 − 40/3 = 80/3 ≈ 26.7 m. The flat-ground formula gives 34.6 m, which is wrong here.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #DopplerEffect #Beats #SoundWaves #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-25-chemistry-r",
+      "time": "2026-12-08T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-25/reel-chemistry.mp4",
+      "caption": "Two iron complexes, two nickel complexes, same metal charges. So why are their magnets so different? 🧲\n\nTotal unpaired electrons in [Fe(CN)₆]⁴⁻, [Fe(H₂O)₆]²⁺, [Ni(CN)₄]²⁻ and [NiCl₄]²⁻ together? NSEC-level coordination chemistry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, (6, 4).\n2-Methylbutane has 4 kinds of H, so 4 structural products. Two of them are chiral (2 forms each), so x = 6. Enantiomers boil at the same temperature, so distillation gives only y = 4 fractions.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#ChemistryOlympiad #NSEC #USNCO #CoordinationCompounds #CrystalFieldTheory #Magnetism #InorganicChemistry #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-26-maths-r",
+      "time": "2026-12-08T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-26/reel-maths.mp4",
+      "caption": "Looks like derangements. It's NOT derangements. 🔀\n\nArrange 1, 2, 3, 4, 5, 6 in a row so that no number is immediately followed by the next one (no 12, 23, 34, 45, 56). How many ways? Integer answer. AIME / IOQM-level combinatorics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, 6.\nA circle touching both axes in the first quadrant has centre (r, r). Through (2, 1): (2 − r)² + (1 − r)² = r², so r² − 6r + 5 = 0, giving r = 1 or r = 5. Both circles work: 1 + 5 = 6. The big one is easy to miss!\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#MathOlympiad #AIME #IOQM #AMC12 #Combinatorics #InclusionExclusion #Permutations #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-26-chemistry-r",
+      "time": "2026-12-09T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-26/reel-chemistry.mp4",
+      "caption": "One density, one edge length, one hidden lattice. Can you find the atom's radius? 💎\n\nM = 93 g/mol, cubic cell with a = 330 pm, density 8.55 g/cm³. Atomic radius? NSEC-level solid state.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 6.\n[Fe(CN)₆]⁴⁻: low-spin d⁶, 0 unpaired. [Fe(H₂O)₆]²⁺: high-spin d⁶, 4. [Ni(CN)₄]²⁻: square planar d⁸, 0. [NiCl₄]²⁻: tetrahedral d⁸, 2. Total = 6. Ligand strength AND geometry both matter.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#ChemistryOlympiad #NSEC #USNCO #SolidState #UnitCell #CrystalLattice #BCC #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-26-biology-r",
+      "time": "2026-12-09T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-26/reel-biology.mp4",
+      "caption": "10,000 kJ of sunlight is captured by grass. How much ends up as grasshopper? 🦗\n\nPlants respire 40% of GPP. Grasshoppers eat 20% of the NPP, assimilate 50% and respire 60% of that. New grasshopper biomass? The 10% rule will betray you. NSEB-level ecology.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: A, 36 minutes.\nCells divide at random, so the fraction of cells in a phase = the fraction of the cycle it takes. Metaphase: 30/1000 = 3% of 20 h = 0.6 h = 36 min. Divide by ALL cells, not just the 200 dividing ones.\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#BiologyOlympiad #NSEB #USABO #Ecology #EnergyFlow #FoodChain #Productivity #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-27-physics-r",
+      "time": "2026-12-09T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-27/reel-physics.mp4",
+      "caption": "A rolling ball hits a perfectly smooth ramp. Does its spin help it climb higher? 🎳⛸️\n\nA solid sphere rolls without slipping at 7 m/s, then goes up a FRICTIONLESS incline. Max height of its centre? NSEP-level rotation, and one word changes everything.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, 1 m/s.\nEMF = BLv drives I = BLv/R, and the magnetic force BIL = B²L²v/R pushes up. At terminal speed it equals mg: v = mgR/(B²L²) = (0.02 × 10 × 0.2)/(0.16 × 0.25) = 1 m/s. Check: I²R = 0.2 W = mgv ✔.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #RotationalMotion #RollingMotion #Energy #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-28-physics-r",
+      "time": "2026-12-09T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-28/reel-physics.mp4",
+      "caption": "Drop your magnifying lens in water. Does it still focus the same way? 🔍💧\n\nConvex glass lens (n = 1.5, f = 20 cm in air) fully in water (n = 4/3). Object in water 100 cm away. Where's the image? NSEP-level optics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: A, 2.45 m.\nOn a frictionless incline there's no torque about the centre, so the spin can't change and its energy can't become height. Only ½Mv² converts: h = v²/2g = 49/20 = 2.45 m. The ball is still spinning at the top!\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Optics #Lenses #Refraction #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-11-29-maths-r",
+      "time": "2026-12-10T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-11-29/reel-maths.mp4",
+      "caption": "6 and 8 → 10? That's what the question WANTS you to think. 📐\n\nTriangle ABC: BC = 6, CA = 8, and the medians from A and B are perpendicular. Find AB. IOQM / RMO-level geometry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, 4.\nSwap x → 1/x and solve: f(x) = 2/x − x, an odd function. So f(x) = f(−x) forces f(x) = 0: x² = 2. Sum of squares = 2 + 2 = 4. Odd functions CAN equal their mirror, where they are zero!\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#MathOlympiad #IOQM #RMO #AMC12 #Geometry #Triangles #Medians #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
