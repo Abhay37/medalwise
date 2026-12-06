@@ -1,0 +1,12 @@
+Signal reaches 5 cm in 2 ms and 10 cm in 3 ms. ⚡ How fast is this nerve, really?
+
+Frog sciatic nerve stimulated at S. Electrodes R1 (5 cm) and R2 (10 cm) record the action potential at 2 ms and 3 ms. Conduction velocity? NSEB-level nerve physiology.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 25 µmol/min.
+Km triples to 6 mM, Vmax stays 100. v = 100 × 2/(6 + 2) = 25 µmol/min. Without the inhibitor it would be 50, so the rate halves.
+
+🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#BiologyOlympiad #NSEB #USABO #Neurophysiology #ActionPotential #NerveConduction #Physiology #NEET #BiologyPuzzle #Medalwise

@@ -1,0 +1,57 @@
+{
+ "note": "Post after the 2026-12-02 batch (i.e. after 2026-12-11 06:30 IST: Dec 11 09:30 maths, 14:30 physics, 20:00 chemistry, Dec 12 06:30 biology) (captions carry its answers). Fill time with the next free slots in this order; slot_ist/region are the intended rotation.",
+ "posts": [
+  {
+   "id": "2026-12-07-maths",
+   "time": null,
+   "slot_ist": "09:30",
+   "region": "US West",
+   "type": "reel",
+   "media": "autopost/media/2026-12-07/reel-maths.mp4",
+   "caption": "Pick numbers from 1 to 2026. At some point, one MUST divide another. 🕊️📦\n\nWhat is the smallest k so that ANY k numbers you choose always include a pair where one divides the other? IOQM / RMO-level pigeonhole.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, −1/8.\nCall the product P and s = sin(π/7). Multiply by 8s and use 2 sin x cos x = sin 2x three times: 8sP = sin(8π/7) = −sin(π/7) = −s. So P = −1/8 (cos 4π/7 is negative!).\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#MathOlympiad #IOQM #RMO #AMC12 #Combinatorics #PigeonholePrinciple #NumberTheory #MathPuzzle #GiftedKids #Medalwise",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "2026-12-07-physics",
+   "time": null,
+   "slot_ist": "14:30",
+   "region": "Australia",
+   "type": "reel",
+   "media": "autopost/media/2026-12-07/reel-physics.mp4",
+   "caption": "Max power when R = r? Careful! 🔋\n\nCell: EMF 12 V, internal resistance 2 Ω, in series with a fixed 1 Ω resistor and a variable R. Which R gives maximum power IN R, and how much? NSEP-level current electricity.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, −Q/2.\nThe earthed sphere sits at zero potential: kq/R + kQ/(2R) = 0, so q = −Q/2. Earthing means V = 0, not q = 0.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #CurrentElectricity #MaxPowerTransfer #Circuits #PhysicsPuzzle #JEEAdvanced #Medalwise",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "2026-12-07-chemistry",
+   "time": null,
+   "slot_ist": "20:00",
+   "region": "India",
+   "type": "reel",
+   "media": "autopost/media/2026-12-07/reel-chemistry.mp4",
+   "caption": "Three chiral-looking carbons. Eight isomers? Count again. 🪞\n\nPentane-2,3,4-triol, CH₃–CH(OH)–CH(OH)–CH(OH)–CH₃. How many stereoisomers in total, and how many are optically active? NSEC-level stereochemistry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: A, −277.6 kJ/mol.\nC₂H₅OH formation = 2 C + 3 H₂ burned minus ethanol burned: 2(−393.5) + 3(−285.8) − (−1366.8) = −277.6 kJ/mol (Hess's law).\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#ChemistryOlympiad #NSEC #USNCO #Stereochemistry #MesoCompounds #Chirality #OrganicChemistry #ChemistryPuzzle #JEEChemistry #Medalwise",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "2026-12-07-biology",
+   "time": null,
+   "slot_ist": "06:30",
+   "region": "US East",
+   "type": "reel",
+   "media": "autopost/media/2026-12-07/reel-biology.mp4",
+   "caption": "Signal reaches 5 cm in 2 ms and 10 cm in 3 ms. ⚡ How fast is this nerve, really?\n\nFrog sciatic nerve stimulated at S. Electrodes R1 (5 cm) and R2 (10 cm) record the action potential at 2 ms and 3 ms. Conduction velocity? NSEB-level nerve physiology.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 25 µmol/min.\nKm triples to 6 mM, Vmax stays 100. v = 100 × 2/(6 + 2) = 25 µmol/min. Without the inhibitor it would be 50, so the rate halves.\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://abhay37.github.io/medalwise/\n\n#BiologyOlympiad #NSEB #USABO #Neurophysiology #ActionPotential #NerveConduction #Physiology #NEET #BiologyPuzzle #Medalwise",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  }
+ ]
+}

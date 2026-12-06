@@ -1,0 +1,12 @@
+Pick numbers from 1 to 2026. At some point, one MUST divide another. 🕊️📦
+
+What is the smallest k so that ANY k numbers you choose always include a pair where one divides the other? IOQM / RMO-level pigeonhole.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, −1/8.
+Call the product P and s = sin(π/7). Multiply by 8s and use 2 sin x cos x = sin 2x three times: 8sP = sin(8π/7) = −sin(π/7) = −s. So P = −1/8 (cos 4π/7 is negative!).
+
+🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#MathOlympiad #IOQM #RMO #AMC12 #Combinatorics #PigeonholePrinciple #NumberTheory #MathPuzzle #GiftedKids #Medalwise
