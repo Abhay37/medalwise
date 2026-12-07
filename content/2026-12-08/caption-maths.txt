@@ -1,0 +1,12 @@
+Over a million dots inside one triangle, and you can count them in 3 lines. 🔺
+
+Triangle with vertices (0, 0), (2026, 0) and (0, 1013). How many integer points lie STRICTLY inside? The slanted edge hides the trap. IOQM / AIME-level geometry.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: 1014.
+Write each number as 2^a × (odd part). There are 1013 odd parts, so 1013 boxes, and two numbers in one box always divide each other. 1014 numbers force a shared box. 1013 is not enough: 1014, 1015, …, 2026 has no pair that divides.
+
+🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#MathOlympiad #IOQM #AIME #AMC12 #PicksTheorem #LatticePoints #Geometry #MathPuzzle #GiftedKids #Medalwise
