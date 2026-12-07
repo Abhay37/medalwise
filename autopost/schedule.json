@@ -878,6 +878,50 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-12-08-biology",
+      "time": "2026-12-12T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-08/reel-biology.mp4",
+      "caption": "Dad affected. All his daughters affected. None of his sons. 🧬\n\nOne daughter's affected son marries a normal woman. What is the chance his first SON is affected? Read the pedigree first, then predict. NSEB-level genetics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, 50 m/s.\nUse the two electrodes, not the stimulus: 5 cm between R1 and R2 in 3 − 2 = 1 ms gives 0.05/0.001 = 50 m/s. Timing from S includes latency, which gives the wrong 25 or 33.3 m/s.\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://medalwise.com\n\n#BiologyOlympiad #NSEB #USABO #Genetics #Pedigree #XLinked #Inheritance #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-08-maths",
+      "time": "2026-12-12T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-08/reel-maths.mp4",
+      "caption": "Over a million dots inside one triangle, and you can count them in 3 lines. 🔺\n\nTriangle with vertices (0, 0), (2026, 0) and (0, 1013). How many integer points lie STRICTLY inside? The slanted edge hides the trap. IOQM / AIME-level geometry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: 1014.\nWrite each number as 2^a × (odd part). There are 1013 odd parts, so 1013 boxes, and two numbers in one box always divide each other. 1014 numbers force a shared box. 1013 is not enough: 1014, 1015, …, 2026 has no pair that divides.\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#MathOlympiad #IOQM #AIME #AMC12 #PicksTheorem #LatticePoints #Geometry #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-08-physics",
+      "time": "2026-12-12T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-08/reel-physics.mp4",
+      "caption": "Drill one hole in a tank on a stand. Where does the water reach farthest? 💧📏\n\nOpen tank on a 3 m platform, water 5 m deep. How high above the tank's bottom should the hole be for maximum range on the ground? The textbook rule fails here. NSEP-level fluids.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, R = 3 Ω, 12 W.\nSeen from R, the rest of the circuit is 12 V with 2 + 1 = 3 Ω. Maximum power when R = 3 Ω: I = 12/6 = 2 A, P = 4 × 3 = 12 W. Matching only the internal 2 Ω is the trap.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #FluidMechanics #Torricelli #Projectile #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-08-chemistry",
+      "time": "2026-12-13T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-08/reel-chemistry.mp4",
+      "caption": "The vapour is 80% A. Is the liquid also 80% A? 🧪\n\nA and B form an ideal solution: P°A = 400 mmHg, P°B = 100 mmHg. The vapour has 80 mol% A. Mole fraction of A in the liquid? NSEC-level solutions.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 4 total, 2 optically active.\nThe molecule is symmetric, so 2³ = 8 over-counts. C2, C4 as (R,R) or (S,S) give one enantiomeric pair. C2, C4 as (R,S) make C3 pseudoasymmetric: 2 different meso forms, both inactive.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#ChemistryOlympiad #NSEC #USNCO #RaoultsLaw #Solutions #VapourPressure #PhysicalChemistry #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
