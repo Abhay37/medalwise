@@ -893,5 +893,29 @@
       "link": "https://www.facebook.com/1880867109928857",
       "at": "2026-12-10T15:16:10.861500+00:00"
     }
+  },
+  "2026-12-02-physics": {
+    "instagram": {
+      "status": "published",
+      "link": "https://www.instagram.com/reel/DgzLAZMswDx/",
+      "at": "2026-12-11T07:16:25.919995+00:00"
+    },
+    "facebook": {
+      "status": "published",
+      "link": "https://www.facebook.com/3554738368038892",
+      "at": "2026-12-11T07:16:25.919995+00:00"
+    }
+  },
+  "2026-12-07-maths": {
+    "instagram": {
+      "status": "published",
+      "link": "https://www.instagram.com/reel/DgzLFystEzC/",
+      "at": "2026-12-11T07:16:25.919995+00:00"
+    },
+    "facebook": {
+      "status": "published",
+      "link": "https://www.facebook.com/1693495285461209",
+      "at": "2026-12-11T07:16:25.919995+00:00"
+    }
   }
 }
