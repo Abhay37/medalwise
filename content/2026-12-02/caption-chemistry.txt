@@ -1,0 +1,12 @@
+Three combustions, one hidden formation enthalpy. Can you find it? 🔥
+
+ΔcH: C(graphite) −393.5, H₂ −285.8, C₂H₅OH(l) −1366.8 kJ/mol. ΔfH of liquid ethanol? NSEC-level thermochemistry.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, C₃H₆.
+KOH absorbs CO₂: 90 − 30 = 60 mL = 20x, so x = 3. Leftover O₂ = 30 mL, so 90 mL was used: 20(x + y/4) = 90, giving y = 6. The hydrocarbon is C₃H₆ (propene).
+
+🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#ChemistryOlympiad #NSEC #USNCO #Thermochemistry #HessLaw #Enthalpy #PhysicalChemistry #ChemistryPuzzle #JEEChemistry #Medalwise
