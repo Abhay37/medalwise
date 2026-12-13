@@ -977,6 +977,50 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-12-14-chemistry",
+      "time": "2026-12-14T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-14/reel-chemistry.mp4",
+      "caption": "Same n = 5, two very different answers. Sample or single atom? ⚛️\n\nH atoms excited to n = 5. (i) Max number of different lines from a large sample? (ii) Max photons ONE atom can emit returning to n = 1? NSEC-level atomic structure.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: A, 0.020 M.\nThiosulphate = 3.00 mmol, so I₂ = 1.50 mmol. IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂, so IO₃⁻ = 0.500 mmol, and 0.500/25.0 = 0.020 M. The trap: I₂ comes from both IO₃⁻ and I⁻.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#ChemistryOlympiad #NSEC #USNCO #AtomicStructure #BohrModel #HydrogenSpectrum #Spectroscopy #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-14-biology",
+      "time": "2026-12-14T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-14/reel-biology.mp4",
+      "caption": "One gene. Four alleles. It sits on the X chromosome. 🧬\n\nHow many different genotypes for this gene can exist in a population, counting men and women together? NSEB-level genetics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, 30 ATP.\nOne glucose needs 6 CO₂. Calvin cycle: 6 × 3 = 18 ATP. The C4 shuttle adds 6 × 2 = 12 ATP-equivalents to regenerate PEP. Total 30 (C3 plants need 18), but maize avoids photorespiration.\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://medalwise.com\n\n#BiologyOlympiad #NSEB #USABO #Genetics #MultipleAlleles #XLinked #SexLinkage #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-14-maths",
+      "time": "2026-12-15T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-14/reel-maths.mp4",
+      "caption": "Solved it in 2 lines? Then you probably fell for the trap. 😈\n\nx² − kx + (k + 3) = 0 has two REAL roots α, β with α² + β² = 10. Find all possible real values of k. One extra check separates toppers from the rest. IOQM / JEE-level algebra.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: 1013.\nWilson: 2026! ≡ −1 (mod 2027). 2026 ≡ −1 and 2025 ≡ −2, so 2 · 2024! ≡ −1 ≡ 2026, giving 2024! ≡ 1013 (mod 2027).\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#MathOlympiad #IOQM #JEEMains #AMC12 #Quadratics #VietasFormulas #Algebra #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-14-physics",
+      "time": "2026-12-15T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-14/reel-physics.mp4",
+      "caption": "A sonometer wire hums at 200 Hz. Dip its hanging weight in water: what's the new note? 🎻💧\n\nThe block (ρ = 4000 kg/m³) stretches the wire. It is now fully immersed in water, same vibrating length. New fundamental frequency? NSEP-level waves + buoyancy.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: A, loses about 17.3 s.\nΔL/L = αΔT = 4 × 10⁻⁴. T ∝ √L, so ΔT/T = 2 × 10⁻⁴. A longer period means the clock runs slow: 2 × 10⁻⁴ × 86 400 s ≈ 17.3 s lost per day.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Waves #Sonometer #Buoyancy #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
