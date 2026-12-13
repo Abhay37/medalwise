@@ -1,0 +1,12 @@
+Solved it in 2 lines? Then you probably fell for the trap. 😈
+
+x² − kx + (k + 3) = 0 has two REAL roots α, β with α² + β² = 10. Find all possible real values of k. One extra check separates toppers from the rest. IOQM / JEE-level algebra.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: 1013.
+Wilson: 2026! ≡ −1 (mod 2027). 2026 ≡ −1 and 2025 ≡ −2, so 2 · 2024! ≡ −1 ≡ 2026, giving 2024! ≡ 1013 (mod 2027).
+
+🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#MathOlympiad #IOQM #JEEMains #AMC12 #Quadratics #VietasFormulas #Algebra #MathPuzzle #GiftedKids #Medalwise

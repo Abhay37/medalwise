@@ -1,0 +1,12 @@
+A sonometer wire hums at 200 Hz. Dip its hanging weight in water: what's the new note? 🎻💧
+
+The block (ρ = 4000 kg/m³) stretches the wire. It is now fully immersed in water, same vibrating length. New fundamental frequency? NSEP-level waves + buoyancy.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: A, loses about 17.3 s.
+ΔL/L = αΔT = 4 × 10⁻⁴. T ∝ √L, so ΔT/T = 2 × 10⁻⁴. A longer period means the clock runs slow: 2 × 10⁻⁴ × 86 400 s ≈ 17.3 s lost per day.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Waves #Sonometer #Buoyancy #PhysicsPuzzle #JEEAdvanced #Medalwise
