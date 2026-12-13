@@ -933,6 +933,50 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-12-13-physics",
+      "time": "2026-12-13T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-13/reel-physics.mp4",
+      "caption": "A pendulum clock on a hot summer day: does it run fast or slow, and by how much? 🕰️🌡️\n\nA brass pendulum clock keeps perfect time at 15 °C. All day it is 35 °C (α = 2 × 10⁻⁵ /°C). How much does it gain or lose in 24 hours? NSEP-level thermal physics + SHM.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 1 m above the bottom.\nAt depth d the jet leaves at √(2gd) from height 8 − d, so range R = 2√(d(8 − d)), largest when d = 4 m. The hole is 5 − 4 = 1 m above the bottom and the water lands 8 m away. \"Half the depth\" only works for a tank on the ground.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #ThermalExpansion #Pendulum #SHM #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-13-chemistry",
+      "time": "2026-12-13T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-13/reel-chemistry.mp4",
+      "caption": "Where did all that iodine come from? 🧪\n\n25.0 mL of KIO₃ is added to excess KI in acid. The I₂ needs 30.0 mL of 0.100 M Na₂S₂O₃ to reach the starch end point. Molarity of KIO₃? NSEC-level redox titration.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, x_A = 0.50.\nRaoult + Dalton: 0.8 = 400x / (400x + 100(1 − x)), so 160x = 80 and x = 0.50. Check: p_A = 200, p_B = 50, y_A = 200/250 = 0.80. The more volatile A is richer in the vapour than in the liquid.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#ChemistryOlympiad #NSEC #USNCO #Iodometry #Redox #Titration #Stoichiometry #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-13-biology",
+      "time": "2026-12-14T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-13/reel-biology.mp4",
+      "caption": "Maize grows faster than wheat in the heat. But how much ATP does it spend per glucose? 🌽\n\nCalvin cycle: 3 ATP + 2 NADPH per CO₂. In C4 plants, regenerating PEP costs 2 ATP-equivalents per CO₂. How many ATP does maize need for ONE glucose? NSEB-level plant physiology.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: A, 0.\nAffected father → all daughters affected, no sons: X-linked dominant. The affected grandson is XᴬY, and his sons get his Y, never his X. So no son of his is affected (but every daughter will be).\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://medalwise.com\n\n#BiologyOlympiad #NSEB #USABO #Photosynthesis #C4Plants #CalvinCycle #PlantPhysiology #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-13-maths",
+      "time": "2026-12-14T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-13/reel-maths.mp4",
+      "caption": "A 5800-digit number divided by 2027, in 4 lines and no calculator. ⚡\n\n2027 is prime. Find the remainder when 2024! is divided by 2027. One famous theorem plus one clever step. IOQM / RMO-level number theory.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: 1024144.\nPick's theorem: A = I + B/2 − 1. Area = 1026169. Boundary B = 2026 + 1013 + gcd(2026, 1013) = 4052. So I = 1026169 − 2026 + 1 = 1024144. The trap is counting only the corners on the slanted edge.\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#MathOlympiad #IOQM #RMO #AIME #NumberTheory #WilsonsTheorem #ModularArithmetic #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
