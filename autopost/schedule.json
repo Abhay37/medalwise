@@ -1021,6 +1021,16 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-12-13-maths-r",
+      "time": "2026-12-15T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-13/reel-maths.mp4",
+      "caption": "A 5800-digit number divided by 2027, in 4 lines and no calculator. ⚡\n\n2027 is prime. Find the remainder when 2024! is divided by 2027. One famous theorem plus one clever step. IOQM / RMO-level number theory.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: 1024144.\nPick's theorem: A = I + B/2 − 1. Area = 1026169. Boundary B = 2026 + 1013 + gcd(2026, 1013) = 4052. So I = 1026169 − 2026 + 1 = 1024144. The trap is counting only the corners on the slanted edge.\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#MathOlympiad #IOQM #RMO #AIME #NumberTheory #WilsonsTheorem #ModularArithmetic #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram"
+      ]
     }
   ]
 }
