@@ -1054,8 +1054,8 @@
     "instagram": {
       "status": "retry",
       "error": "An unexpected error has occurred. Please retry your request later.",
-      "tries": 1,
-      "at": "2026-12-14T04:03:56.486213+00:00"
+      "tries": 2,
+      "at": "2026-12-14T04:06:50.655567+00:00"
     },
     "facebook": {
       "status": "published",
