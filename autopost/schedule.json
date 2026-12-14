@@ -1031,6 +1031,50 @@
       "networks": [
         "instagram"
       ]
+    },
+    {
+      "id": "2026-12-15-biology",
+      "time": "2026-12-15T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-15/reel-biology.mp4",
+      "caption": "Half the haemoglobin, perfect lungs. 🩸\n\nSevere anaemia (Hb 7.5 vs normal 15 g/dL), normal lungs. Compared with a healthy person, what happens to arterial PO₂, % saturation and O₂ content? It surprises most doctors-to-be. NSEB-level physiology.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 14.\nFemales (XX) carry 2 alleles: 4 × 5 / 2 = 10 genotypes. Males (XY) carry only 1 allele: 4 genotypes. Total = 10 + 4 = 14.\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://medalwise.com\n\n#BiologyOlympiad #NSEB #USABO #Physiology #Haemoglobin #OxygenTransport #Anaemia #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-15-maths",
+      "time": "2026-12-16T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-15/reel-maths.mp4",
+      "caption": "The famous 13-14-15 triangle hides two centres only about 1 unit apart. 📏\n\nTriangle ABC has sides 13, 14 and 15. O is its circumcentre and I its incentre. Exactly how long is OI? IOQM / RMO-level geometry.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, k = 1 − √17 only.\nVieta: α² + β² = k² − 2(k + 3) = 10, so k = 1 ± √17. Real roots need D = (k − 6)(k + 2) ≥ 0, i.e. k ≤ −2 or k ≥ 6. 1 + √17 ≈ 5.12 fails; 1 − √17 ≈ −3.12 works.\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#MathOlympiad #IOQM #RMO #AMC12 #Geometry #EulersTheorem #TriangleCentres #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-15-physics",
+      "time": "2026-12-16T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-15/reel-physics.mp4",
+      "caption": "Put a thin glass sheet over one slit in Young's experiment. How far do the fringes jump, and which way? 🌈🔬\n\nλ = 600 nm, glass n = 1.5, t = 6 μm. By how many fringes does the central bright fringe shift, and in which direction? NSEP-level wave optics.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 173 Hz.\nIn water the tension drops by the buoyant force: T'/T = (4000 − 1000)/4000 = 3/4. Since f ∝ √T, f' = 200 × √(3/4) = 100√3 ≈ 173 Hz.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #WaveOptics #YDSE #Interference #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-15-chemistry",
+      "time": "2026-12-16T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-15/reel-chemistry.mp4",
+      "caption": "H₂ and O₂ mixed 1 : 4 by mass. What leaks out first, and in what ratio? 💨\n\nThe mixture effuses through a tiny hole. What is the mole ratio H₂ : O₂ in the gas that comes out first? (H₂ = 2, O₂ = 32 g/mol) NSEC-level gas laws.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, (10, 4).\nA large sample can show every pair of levels from 1 to 5: 5 × 4 / 2 = 10 lines. One atom gives the most photons by stepping down one level at a time, 5→4→3→2→1: only 4 photons.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#ChemistryOlympiad #NSEC #USNCO #GasLaws #GrahamsLaw #Effusion #PhysicalChemistry #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
