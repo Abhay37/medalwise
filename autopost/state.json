@@ -1049,5 +1049,18 @@
       "link": "https://www.facebook.com/2401380380717295",
       "at": "2026-12-14T01:04:01.772939+00:00"
     }
+  },
+  "2026-12-13-maths": {
+    "instagram": {
+      "status": "retry",
+      "error": "An unexpected error has occurred. Please retry your request later.",
+      "tries": 1,
+      "at": "2026-12-14T04:03:56.486213+00:00"
+    },
+    "facebook": {
+      "status": "published",
+      "link": "https://www.facebook.com/2617415825414136",
+      "at": "2026-12-14T04:03:56.486213+00:00"
+    }
   }
 }
