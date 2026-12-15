@@ -1075,6 +1075,50 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-12-16-maths",
+      "time": "2026-12-16T20:00:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-16/reel-maths.mp4",
+      "caption": "LCM = 2026². Pick a and b. How many ways? 🔢\n\nHow many ordered pairs of positive integers (a, b) satisfy lcm(a, b) = 2026²? (2026 = 2 × 1013, and 1013 is prime.) Think prime by prime. AIME / IOQM-level number theory.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, √65 / 8.\nHeron: area = 84, so r = 84/21 = 4 and R = 13·14·15/(4·84) = 65/8. Euler: OI² = R(R − 2r) = (65/8)(1/8) = 65/64, so OI = √65/8 ≈ 1.008.\n\n🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#MathOlympiad #AIME #IOQM #AMC12 #NumberTheory #LCM #Counting #MathPuzzle #GiftedKids #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-16-physics",
+      "time": "2026-12-17T06:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-16/reel-physics.mp4",
+      "caption": "A proton enters a magnetic field at 60° and starts to corkscrew. 🌀🧲 How stretched is the spiral?\n\nWhat is the ratio of the helix's pitch (distance moved along B in one turn) to its radius? No numbers needed. NSEP-level magnetism.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: A, 5 fringes towards the covered slit.\nThe sheet adds an extra path (n − 1)t = 0.5 × 6 μm = 3 μm, which is 3/0.6 = 5 fringes. The covered path is effectively longer, so the central fringe moves towards the covered slit.\n\n🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com\n\n#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Magnetism #LorentzForce #HelicalMotion #PhysicsPuzzle #JEEAdvanced #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-16-chemistry",
+      "time": "2026-12-17T09:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-16/reel-chemistry.mp4",
+      "caption": "Acid and base exactly neutralised, so the pH must be 7… right? 🤔\n\n50 mL of 0.20 M CH₃COOH is titrated with 0.20 M NaOH (pKa 4.74, log 2 = 0.30). What is the pH at the equivalence point? NSEC-level ionic equilibrium.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: B, 16 : 1.\nConvert mass to moles first: H₂ = 1/2 = 0.5, O₂ = 4/32 = 0.125, so 4 : 1. Graham: H₂ effuses √(32/2) = 4 times faster. First gas out = 4 × 4 = 16 : 1.\n\n🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com\n\n#ChemistryOlympiad #NSEC #USNCO #IonicEquilibrium #SaltHydrolysis #Titration #pH #ChemistryPuzzle #JEEChemistry #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "2026-12-16-biology",
+      "time": "2026-12-17T14:30:00+05:30",
+      "type": "reel",
+      "media": "autopost/media/2026-12-16/reel-biology.mp4",
+      "caption": "Every solution is 300 mOsm or more. Yet some red cells still swell. 🩸\n\nRBCs (~300 mOsm inside; the membrane lets urea through but not NaCl or sucrose) go into: (i) 300 NaCl, (ii) 300 urea, (iii) 150 NaCl + 150 urea, (iv) 300 sucrose + 100 urea. Which swell? NSEB-level cell biology.\n\nComment your answer 👇 Solution tomorrow.\n\n✅ Last answer: C, normal PO₂ and saturation, about half the O₂ content.\nPO₂ is set by the lungs and saturation by PO₂, so both stay normal. Content = 1.34 × Hb × Sat: 20 mL/dL normally, about 10 with Hb 7.5.\n\n🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://medalwise.com\n\n#BiologyOlympiad #NSEB #USABO #CellBiology #Osmosis #Tonicity #RBC #NEET #BiologyPuzzle #Medalwise",
+      "networks": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
