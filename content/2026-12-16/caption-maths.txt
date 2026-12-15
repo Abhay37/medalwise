@@ -1,0 +1,12 @@
+LCM = 2026². Pick a and b. How many ways? 🔢
+
+How many ordered pairs of positive integers (a, b) satisfy lcm(a, b) = 2026²? (2026 = 2 × 1013, and 1013 is prime.) Think prime by prime. AIME / IOQM-level number theory.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, √65 / 8.
+Heron: area = 84, so r = 84/21 = 4 and R = 13·14·15/(4·84) = 65/8. Euler: OI² = R(R − 2r) = (65/8)(1/8) = 65/64, so OI = √65/8 ≈ 1.008.
+
+🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#MathOlympiad #AIME #IOQM #AMC12 #NumberTheory #LCM #Counting #MathPuzzle #GiftedKids #Medalwise

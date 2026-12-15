@@ -1,0 +1,12 @@
+A proton enters a magnetic field at 60° and starts to corkscrew. 🌀🧲 How stretched is the spiral?
+
+What is the ratio of the helix's pitch (distance moved along B in one turn) to its radius? No numbers needed. NSEP-level magnetism.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: A, 5 fringes towards the covered slit.
+The sheet adds an extra path (n − 1)t = 0.5 × 6 μm = 3 μm, which is 3/0.6 = 5 fringes. The covered path is effectively longer, so the central fringe moves towards the covered slit.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Magnetism #LorentzForce #HelicalMotion #PhysicsPuzzle #JEEAdvanced #Medalwise
