@@ -1086,5 +1086,18 @@
       "link": "https://www.facebook.com/2181458095865158",
       "at": "2026-12-14T15:30:30.063989+00:00"
     }
+  },
+  "2026-12-14-maths": {
+    "instagram": {
+      "status": "retry",
+      "error": "Instagram could not process the media (ERROR).",
+      "tries": 1,
+      "at": "2026-12-15T01:04:06.070253+00:00"
+    },
+    "facebook": {
+      "status": "published",
+      "link": "https://www.facebook.com/1163020809911446",
+      "at": "2026-12-15T01:04:06.070253+00:00"
+    }
   }
 }
