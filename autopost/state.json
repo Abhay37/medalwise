@@ -1089,10 +1089,9 @@
   },
   "2026-12-14-maths": {
     "instagram": {
-      "status": "retry",
-      "error": "Instagram could not process the media (ERROR).",
-      "tries": 1,
-      "at": "2026-12-15T01:04:06.070253+00:00"
+      "status": "published",
+      "link": "https://www.instagram.com/reel/Dg80ALYCBor/",
+      "at": "2026-12-15T01:07:22.637727+00:00"
     },
     "facebook": {
       "status": "published",
