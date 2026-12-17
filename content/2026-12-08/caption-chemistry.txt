@@ -1,0 +1,12 @@
+The vapour is 80% A. Is the liquid also 80% A? 🧪
+
+A and B form an ideal solution: P°A = 400 mmHg, P°B = 100 mmHg. The vapour has 80 mol% A. Mole fraction of A in the liquid? NSEC-level solutions.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 4 total, 2 optically active.
+The molecule is symmetric, so 2³ = 8 over-counts. C2, C4 as (R,R) or (S,S) give one enantiomeric pair. C2, C4 as (R,S) make C3 pseudoasymmetric: 2 different meso forms, both inactive.
+
+🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#ChemistryOlympiad #NSEC #USNCO #RaoultsLaw #Solutions #VapourPressure #PhysicalChemistry #ChemistryPuzzle #JEEChemistry #Medalwise

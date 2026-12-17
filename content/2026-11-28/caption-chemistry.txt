@@ -1,0 +1,12 @@
+Rate doubles from 300 K to 310 K. Does it double again from 310 K to 320 K? 🌡️
+
+Same activation energy. By what factor does k rise from 310 K to 320 K? (ln 2 = 0.693) NSEC-level kinetics.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: C, 2,3-dimethylbut-2-ene.
+H⁺ adds to C1, giving a 2° carbocation. A 1,2-methyl shift makes it 3°, so Br⁻ gives 2-bromo-2,3-dimethylbutane. Alc. KOH then eliminates (Zaitsev) to the tetrasubstituted alkene (CH₃)₂C=C(CH₃)₂.
+
+🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#ChemistryOlympiad #NSEC #USNCO #ChemicalKinetics #ArrheniusEquation #ActivationEnergy #PhysicalChemistry #ChemistryPuzzle #JEEChemistry #Medalwise

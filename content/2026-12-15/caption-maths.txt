@@ -1,0 +1,12 @@
+The famous 13-14-15 triangle hides two centres only about 1 unit apart. 📏
+
+Triangle ABC has sides 13, 14 and 15. O is its circumcentre and I its incentre. Exactly how long is OI? IOQM / RMO-level geometry.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, k = 1 − √17 only.
+Vieta: α² + β² = k² − 2(k + 3) = 10, so k = 1 ± √17. Real roots need D = (k − 6)(k + 2) ≥ 0, i.e. k ≤ −2 or k ≥ 6. 1 + √17 ≈ 5.12 fails; 1 − √17 ≈ −3.12 works.
+
+🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#MathOlympiad #IOQM #RMO #AMC12 #Geometry #EulersTheorem #TriangleCentres #MathPuzzle #GiftedKids #Medalwise

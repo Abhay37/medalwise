@@ -1,0 +1,12 @@
+Swing a ball in a vertical circle on a rod instead of a string. Same minimum speed? 🔄
+
+Light rigid rod, L = 0.8 m. Minimum speed at the bottom to complete the circle, and the rod's force at the top? NSEP-level circular motion.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: D, 362.5 K.
+Insulated and rigid, so total internal energy is conserved. He: 2 × 3R/2 × 300 = 900R. N₂: 2 × 5R/2 × 400 = 2000R. (3R + 5R)T = 2900R, so T = 362.5 K. The diatomic gas stores more energy per kelvin, so it's not 350 K.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #CircularMotion #VerticalCircle #Mechanics #PhysicsPuzzle #JEEAdvanced #Medalwise

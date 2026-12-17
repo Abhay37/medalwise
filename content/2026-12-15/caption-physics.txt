@@ -1,0 +1,12 @@
+Put a thin glass sheet over one slit in Young's experiment. How far do the fringes jump, and which way? 🌈🔬
+
+λ = 600 nm, glass n = 1.5, t = 6 μm. By how many fringes does the central bright fringe shift, and in which direction? NSEP-level wave optics.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 173 Hz.
+In water the tension drops by the buoyant force: T'/T = (4000 − 1000)/4000 = 3/4. Since f ∝ √T, f' = 200 × √(3/4) = 100√3 ≈ 173 Hz.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #WaveOptics #YDSE #Interference #PhysicsPuzzle #JEEAdvanced #Medalwise

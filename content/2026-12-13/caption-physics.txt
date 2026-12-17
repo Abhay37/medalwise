@@ -1,0 +1,12 @@
+A pendulum clock on a hot summer day: does it run fast or slow, and by how much? 🕰️🌡️
+
+A brass pendulum clock keeps perfect time at 15 °C. All day it is 35 °C (α = 2 × 10⁻⁵ /°C). How much does it gain or lose in 24 hours? NSEP-level thermal physics + SHM.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 1 m above the bottom.
+At depth d the jet leaves at √(2gd) from height 8 − d, so range R = 2√(d(8 − d)), largest when d = 4 m. The hole is 5 − 4 = 1 m above the bottom and the water lands 8 m away. "Half the depth" only works for a tank on the ground.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #ThermalExpansion #Pendulum #SHM #PhysicsPuzzle #JEEAdvanced #Medalwise

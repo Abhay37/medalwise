@@ -1,0 +1,12 @@
+A competitive inhibitor triples Km. Vmax doesn't change. 🧪
+
+Km = 2 mM, Vmax = 100 µmol/min. With the inhibitor, what is the rate at [S] = 2 mM? NSEB-level biochemistry.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 7/8.
+3 rounds in ¹⁴N: 8 molecules = 2 hybrid + 6 light. Back in ¹⁵N, each light one gives 2 hybrids (12), each hybrid gives 1 heavy + 1 hybrid (2 + 2). Hybrid = 14 of 16 = 7/8.
+
+🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#BiologyOlympiad #NSEB #USABO #Enzymes #EnzymeKinetics #MichaelisMenten #Biochemistry #NEET #BiologyPuzzle #Medalwise
