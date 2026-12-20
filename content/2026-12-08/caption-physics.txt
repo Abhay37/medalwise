@@ -1,0 +1,12 @@
+Drill one hole in a tank on a stand. Where does the water reach farthest? 💧📏
+
+Open tank on a 3 m platform, water 5 m deep. How high above the tank's bottom should the hole be for maximum range on the ground? The textbook rule fails here. NSEP-level fluids.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, R = 3 Ω, 12 W.
+Seen from R, the rest of the circuit is 12 V with 2 + 1 = 3 Ω. Maximum power when R = 3 Ω: I = 12/6 = 2 A, P = 4 × 3 = 12 W. Matching only the internal 2 Ω is the trap.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #FluidMechanics #Torricelli #Projectile #PhysicsPuzzle #JEEAdvanced #Medalwise

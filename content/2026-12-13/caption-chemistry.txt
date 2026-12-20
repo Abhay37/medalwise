@@ -1,0 +1,12 @@
+Where did all that iodine come from? 🧪
+
+25.0 mL of KIO₃ is added to excess KI in acid. The I₂ needs 30.0 mL of 0.100 M Na₂S₂O₃ to reach the starch end point. Molarity of KIO₃? NSEC-level redox titration.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, x_A = 0.50.
+Raoult + Dalton: 0.8 = 400x / (400x + 100(1 − x)), so 160x = 80 and x = 0.50. Check: p_A = 200, p_B = 50, y_A = 200/250 = 0.80. The more volatile A is richer in the vapour than in the liquid.
+
+🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#ChemistryOlympiad #NSEC #USNCO #Iodometry #Redox #Titration #Stoichiometry #ChemistryPuzzle #JEEChemistry #Medalwise

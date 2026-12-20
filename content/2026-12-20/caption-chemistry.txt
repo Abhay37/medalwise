@@ -1,0 +1,12 @@
+Heat limestone and it turns to quicklime. But at what temperature does that become spontaneous? 🔥
+
+CaCO₃ → CaO + CO₂. ΔfH° (kJ/mol): −1207, −635, −394. S° (J/K·mol): 93, 40, 214. Assume ΔH° and ΔS° stay constant. NSEC-level thermodynamics.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, pH 8.87.
+At equivalence 50 mL of NaOH has been added, so the volume is 100 mL and [CH₃COO⁻] = 0.10 M (not 0.20). Then pH = 7 + ½(pKa + log c) = 7 + ½(4.74 − 1) = 8.87.
+
+🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#ChemistryOlympiad #NSEC #USNCO #Thermodynamics #GibbsEnergy #Entropy #PhysicalChemistry #ChemistryPuzzle #JEEChemistry #Medalwise

@@ -1,0 +1,12 @@
+Helium at 300 K meets nitrogen at 400 K, same number of moles. Is the final temperature 350 K? 🌡️🎈
+
+Insulated rigid box, 2 mol He | 2 mol N₂, partition removed. Final temperature? NSEP-level thermodynamics.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: C, 400 cm, real.
+In water the lens is much weaker: (1.5/(4/3) − 1) = 0.125 vs 0.5 in air, so f = 80 cm. Then 1/v = 1/80 − 1/100 = 1/400: a real image 400 cm away. Using f = 20 cm gives the trap answer 25 cm.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Thermodynamics #KineticTheory #IdealGas #PhysicsPuzzle #JEEAdvanced #Medalwise

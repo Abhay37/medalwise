@@ -1,0 +1,12 @@
+Acid and base exactly neutralised, so the pH must be 7… right? 🤔
+
+50 mL of 0.20 M CH₃COOH is titrated with 0.20 M NaOH (pKa 4.74, log 2 = 0.30). What is the pH at the equivalence point? NSEC-level ionic equilibrium.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 16 : 1.
+Convert mass to moles first: H₂ = 1/2 = 0.5, O₂ = 4/32 = 0.125, so 4 : 1. Graham: H₂ effuses √(32/2) = 4 times faster. First gas out = 4 × 4 = 16 : 1.
+
+🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#ChemistryOlympiad #NSEC #USNCO #IonicEquilibrium #SaltHydrolysis #Titration #pH #ChemistryPuzzle #JEEChemistry #Medalwise

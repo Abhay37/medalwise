@@ -1,0 +1,12 @@
+Odd function means f(x) ≠ f(−x)... always? 🤔
+
+f(x) + 2f(1/x) = 3x for every real x ≠ 0. Find the sum of squares of all real x with f(x) = f(−x). IOQM / RMO-level functional equations.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 07.
+7⁴ = 2401 ≡ 01 (mod 100), so powers of 7 repeat every 4. The exponent 7^2026 ≡ (−1)^2026 = 1 (mod 4), so 7^(7^2026) ≡ 7¹ = 07.
+
+🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#MathOlympiad #IOQM #RMO #AMC12 #FunctionalEquations #Algebra #Functions #MathPuzzle #GiftedKids #Medalwise

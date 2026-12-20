@@ -1,0 +1,12 @@
+A pendulum swinging inside an accelerating car: does its rhythm change? 🚗⏱️
+
+Period 2.00 s at rest. The car accelerates at 7.5 m/s² on a level road. New period? (g = 10) NSEP-level SHM.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 5.66 m/s, and the rod pushes UP with mg.
+A rod can push, so the ball only needs to reach the top: ½mu² = mg(2L), so u = √(4gL) = √32 ≈ 5.66 m/s. At the top v = 0, so the rod must hold up the weight. The string answer (6.32 m/s) doesn't apply!
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #SHM #Pendulum #PseudoForce #PhysicsPuzzle #JEEAdvanced #Medalwise

@@ -1,0 +1,12 @@
+Earth a sphere sitting inside a charged shell. Does it stay neutral? ⚡🌍
+
+Sphere radius R inside a concentric shell (2R) carrying +Q. The sphere is earthed. Charge on the sphere? NSEP-level electrostatics.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, 1.79 s.
+In the car's frame, g and the backward pseudo-acceleration (7.5) add as vectors: g_eff = √(10² + 7.5²) = 12.5 m/s². T' = 2.00 × √(10/12.5) ≈ 1.79 s. The pendulum hangs tilted and swings faster.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #Electrostatics #Capacitance #Potential #PhysicsPuzzle #JEEAdvanced #Medalwise

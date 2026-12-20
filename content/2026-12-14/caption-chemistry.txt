@@ -1,0 +1,12 @@
+Same n = 5, two very different answers. Sample or single atom? ⚛️
+
+H atoms excited to n = 5. (i) Max number of different lines from a large sample? (ii) Max photons ONE atom can emit returning to n = 1? NSEC-level atomic structure.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: A, 0.020 M.
+Thiosulphate = 3.00 mmol, so I₂ = 1.50 mmol. IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂, so IO₃⁻ = 0.500 mmol, and 0.500/25.0 = 0.020 M. The trap: I₂ comes from both IO₃⁻ and I⁻.
+
+🏅 Medalwise: personal 1-on-1 coaching for NSEC, USNCO and JEE chemistry. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#ChemistryOlympiad #NSEC #USNCO #AtomicStructure #BohrModel #HydrogenSpectrum #Spectroscopy #ChemistryPuzzle #JEEChemistry #Medalwise

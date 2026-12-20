@@ -1,0 +1,12 @@
+6 and 8 → 10? That's what the question WANTS you to think. 📐
+
+Triangle ABC: BC = 6, CA = 8, and the medians from A and B are perpendicular. Find AB. IOQM / RMO-level geometry.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: C, 4.
+Swap x → 1/x and solve: f(x) = 2/x − x, an odd function. So f(x) = f(−x) forces f(x) = 0: x² = 2. Sum of squares = 2 + 2 = 4. Odd functions CAN equal their mirror, where they are zero!
+
+🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://abhay37.github.io/medalwise/
+
+#MathOlympiad #IOQM #RMO #AMC12 #Geometry #Triangles #Medians #MathPuzzle #GiftedKids #Medalwise

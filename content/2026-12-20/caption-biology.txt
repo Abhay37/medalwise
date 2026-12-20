@@ -1,0 +1,12 @@
+Meadow W has the most insect species. Is it the most diverse? 🦋
+
+Four meadows, 100 insects each. W: 96, 1, 1, 1, 1. X: 25, 25, 25, 25. Y: 85, 5, 5, 5. Z: 40, 30, 20, 10. Rank them by Simpson's index (1 − Σp²). NSEB-level ecology.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: B, (ii) and (iii).
+Urea crosses the RBC membrane, so only NaCl and sucrose count. (ii) has effective 0 and (iii) has effective 150, so both are hypotonic and the cells swell. (i) and (iv) have effective 300, which is isotonic.
+
+🏅 Medalwise: 1-on-1 Biology Olympiad and NEET mentoring (NSEB, USABO, INBO). Free trial class, link in bio / https://medalwise.com
+
+#BiologyOlympiad #NSEB #USABO #Ecology #Biodiversity #SimpsonsIndex #SpeciesDiversity #NEET #BiologyPuzzle #Medalwise
