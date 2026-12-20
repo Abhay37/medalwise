@@ -1,0 +1,12 @@
+Shorter wavelength, half the brightness. What happens to the stopping voltage? 💡⚡
+
+400 nm light gives a stopping potential of 1.1 V. It is replaced by 200 nm light at HALF the intensity (hc = 1240 eV·nm). New stopping potential? NSEP-level modern physics.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: A, 2π/√3 ≈ 3.6.
+r = mv sin60°/qB and T = 2πm/qB, so pitch p = v cos60° × T. The ratio is p/r = 2π cot60° = 2π/√3. Speed, charge, mass and field all cancel.
+
+🏅 Medalwise: 1-on-1 Physics Olympiad coaching (NSEP, INPhO, USAPhO, F=ma) with Olympiad and JEE mentors. Free trial class, link in bio / https://medalwise.com
+
+#PhysicsOlympiad #NSEP #USAPhO #FmaExam #ModernPhysics #PhotoelectricEffect #QuantumPhysics #PhysicsPuzzle #JEEAdvanced #Medalwise

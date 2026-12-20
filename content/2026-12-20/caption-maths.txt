@@ -1,0 +1,12 @@
+6 people with ₹10, 6 with ₹20, and a cashier with zero change. 😬
+
+The ticket costs ₹10. In how many orders of ₹10 / ₹20 payers can the cashier always give change? Only the pattern of notes matters. IOQM / AIME-level combinatorics.
+
+Comment your answer 👇 Solution tomorrow.
+
+✅ Last answer: 25.
+2026² = 2² × 1013². For each prime, the exponent pair needs max = 2: (2,0), (2,1), (2,2), (0,2), (1,2), which is 5 ways. So there are 5 × 5 = 25 ordered pairs.
+
+🏅 Medalwise: live 1-on-1 coaching for IOQM, RMO, AMC & AIME with Olympiad mentors. Free diagnostic + trial class, link in bio / https://medalwise.com
+
+#MathOlympiad #IOQM #AIME #AMC12 #Combinatorics #CatalanNumbers #ReflectionPrinciple #MathPuzzle #GiftedKids #Medalwise
